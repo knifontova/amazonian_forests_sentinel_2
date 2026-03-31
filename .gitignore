@@ -1,0 +1,6 @@
+.DS_Store
+.env_with_cred
+cred.rtf
+# Checkpoints
+.ipynb_checkpoints
+data/.ipynb_checkpoints

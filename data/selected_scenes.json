@@ -1,0 +1,291 @@
+[
+    {
+        "datetime": "2018-07-16T14:06:09Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/70336651-d44a-47aa-b020-479b98894389",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/4c6a9d11-deca-46ac-914b-d1afe1c27cf1",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/763c1e3d-fb24-45b0-b632-f00fb0c51e27",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2024-07-14T14:06:13Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/67c2060a-edd1-47d5-9142-f6b0922f7724",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/ce9212fc-4f0a-4a71-8467-c83b5d56f1c6",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/af60b322-21e7-4098-ba8c-24398eaee4df",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2024-07-19T14:06:12Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/0018730b-2287-4d6e-b38b-f1aea30acf04",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/49277727-b57e-4b05-833c-db23333c3330",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/03a0fd5e-5e15-494d-b479-2deb04cd2b5e",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2025-07-14T14:06:34Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/d81c2b62-2025-425c-8007-6b77a90743cf",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/21ed7a5b-ee48-4c88-a5be-c7c1ebff4647",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/dba58ea0-e011-419e-8766-48c23d946ae4",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2025-07-19T14:06:14Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/9f916d57-4c05-4f7b-ad82-9cf3f7d8e110",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/6bb02298-39ee-462d-b5a4-151af5a2236c",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/b4608ac0-b5fa-40fd-a5d0-b42b119f3069",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2023-07-10T14:06:16Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/6f7f4ae7-37cf-4dd7-a8cb-58b019f85de2",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/0ea71aab-eed8-4565-bdfe-4525fae3d067",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/0e38a888-ef10-4f1c-b128-210f99c0b8b2",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2025-07-16T14:06:30Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/5965ce79-a2a6-4fc9-a614-9f736830231a",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/c3064148-f85a-4db8-ac5b-a9ad03750709",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/62418e33-8ce7-4058-b83d-5bb9954193eb",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2020-07-10T14:06:15Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/fa4857ba-31eb-4db0-89d9-f394720f0369",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/32b82e48-5b14-4d39-9e4d-15e7e3f8ab9b",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/aa90f11a-71d5-46e5-9d22-405d1d32f5dc",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2023-07-15T14:06:16Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/eee4897f-dbe7-4c21-96ed-740fe6dc872d",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/74955950-90ed-45d8-a1fe-a1efbe9d0509",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/a1737fb3-1487-47e7-b8ee-fc539e2aa8a8",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2023-07-20T14:06:17Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/518e8ce5-aaaf-4fb1-8623-d0bb40617ffa",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/af0a225f-dc84-42f8-a9f5-df55d66e6f5b",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/1304205c-b494-42a6-8076-83b561c5a948",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2020-07-15T14:06:12Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/214aaa72-3773-4faa-81b0-4b8d9e7330b1",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/dc484502-7d9a-4064-861f-d38118c1ed69",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/0f15ec7f-dc16-4363-a52f-562874d0abde",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2019-07-11T14:06:20Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/0246bc19-1b43-41c1-8916-b860547a5fea",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/3c6a40a5-d553-44bf-9595-6b34d7f0bd20",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/27a5bedd-89c3-4828-8769-3b972024bb74",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2019-07-16T14:06:16Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/d2bb2820-30fb-4de4-a9ee-4eda6ea9717a",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/2f9efc4f-3949-4efc-948a-2f096c79758f",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/098d7486-9359-4ba2-951d-4669942134c7",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2021-07-10T14:06:13Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/82cd24d0-ca64-4b0e-a17c-f4d340de2d80",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/cb9f0260-876e-4001-8ad6-c9c6025bdcb9",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/35fb5780-d759-4b8b-96f0-9869e50d9402",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2021-07-15T14:06:14Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/d9cfa5ea-c8cd-4afb-8fa8-c2ba5e4095e2",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/f4371613-1a3a-4fa6-8475-1c1d0782c48e",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/bd467da8-f273-4b35-b4ea-6b8294b90448",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2021-07-20T14:06:13Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/4ededce9-f36c-47a2-b974-3ab1147af7ee",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/45cef1d1-7cb5-4abc-aa79-1556618848ba",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/44be5385-5b83-4651-be24-a753bb560fc9",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    },
+    {
+        "datetime": "2018-07-16T14:06:09Z",
+        "bands": {
+            "b04.tiff": {
+                "href": "https://api.up42.com/v2/assets/e83b2ff4-2538-43b0-a3d9-ebfe3a8706b8",
+                "title": "Red band"
+            },
+            "b08.tiff": {
+                "href": "https://api.up42.com/v2/assets/9df05005-ebde-4c45-bfdd-1ae6c1545fb0",
+                "title": "Near infrared band 1"
+            },
+            "b11.tiff": {
+                "href": "https://api.up42.com/v2/assets/b1bdc1cb-76d5-448c-91c2-3884d99c6336",
+                "title": "Short wave infrared band 1"
+            }
+        }
+    }
+]
